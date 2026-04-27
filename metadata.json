@@ -1,0 +1,6 @@
+{
+  "name": "Traffic System",
+  "description": "An intelligent traffic management system that uses AI to analyze video feeds, optimize signal timing, and detect speed violations across four-way intersections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
